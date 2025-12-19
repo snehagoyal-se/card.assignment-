@@ -1,0 +1,49 @@
+body {
+     background-color: rgb(7, 12, 12);
+     color: white;
+}
+form {
+  text-align: left;
+  margin-top: 20px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+}
+.skills span {
+  background: #2d2c2c;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #e2e2e2;
+}
+input, textarea {
+  flex: 2;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+textarea {
+  resize: none;
+}
+button {
+     width: 100%;
+     margin-top: 15px;
+     padding: 15px;
+     background: #00bcd4;
+     color: rgb(0, 0, 0);
+     border: none;
+     border-radius: 8px;
+     font-weight: bold;
+     display: block;
+     cursor: pointer;
+}
